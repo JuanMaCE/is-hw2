@@ -1,0 +1,11 @@
+{
+  "data": {
+    "title1": "Bienvenidos al sistema",
+    "title2": "Resumen",
+    "title3": "Conclusión",
+    "paragraph": "Este es un texto de ejemplo.",
+    "quote": "El conocimiento es poder.",
+    "image": { "src": "img/logo.png", "alt": "Logo" }
+  },
+  "convert": "markdown"
+}
